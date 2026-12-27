@@ -112,7 +112,6 @@ export class DirectivesLoader {
             const ad_type: ADType = row[4] as ADType;
             const type_cert: string = row[3] as string;
 
-            // eslint-disable-next-line prettier/prettier
             retval.push(
                 AircraftDirectiveData.create(
                     directive_ref,
